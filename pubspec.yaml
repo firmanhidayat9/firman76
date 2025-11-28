@@ -1,0 +1,39 @@
+name: culinariaapk
+description: A Flutter project for Culinaria App
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🔗 Tambahkan ini biar Flutter bisa konek ke API PHP (HTTP Request)
+  http: ^1.1.0
+
+  # 🧠 Untuk simpan data login/user di lokal
+  shared_preferences: ^2.2.2
+
+  # (opsional) Path Provider untuk akses file lokal, misalnya gambar
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/background.jpg
+    - assets/image1.jpg
+    - assets/geprek.jpg
+    - assets/burger.jpg
+    - assets/logo.jpg
+    - assets/nasgor.jpg
+    - assets/velvet.jpg
+
